@@ -1,0 +1,10 @@
+DATA_API_BASE = "https://data-api.polymarket.com"
+LEADERBOARD_URL = f"{DATA_API_BASE}/v1/leaderboard"
+POSITIONS_URL = f"{DATA_API_BASE}/positions"
+
+LEADERBOARD_REFRESH_MINUTES = 15
+POSITION_CACHE_TTL_SECONDS = 300  # 5 minutes
+MAX_CONCURRENT_REQUESTS = 5
+LEADERBOARD_LIMIT = 50
+
+DB_PATH = "polymarket.db"
